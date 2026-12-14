@@ -41,7 +41,7 @@
 | Project | What it does | Stack |
 |---|---|---|
 | 🌿 **[Plant Disease Detection](https://github.com/Sekharkatakota/plant-disease-ai)** | Detects plant leaf diseases from a photo using a MobileNetV2 baseline trained on PlantVillage. *(Add YOLO / ViT / FastAPI / Streamlit / multilingual if those are done.)* | `TensorFlow` `Keras` `OpenCV` `Streamlit` |
-| 📄 **Resume-to-Job Matching** | NLP system that extracts skills from resumes (NER), embeds them and ranks the best-matching jobs. | `Python` `NLP` `Embeddings` `FastAPI` `Streamlit` |
+| 📄 **[Resume-to-Job Matching](https://github.com/Sekharkatakota/Resume_Matcher)** | NLP system that extracts skills from resumes (NER), embeds them and ranks the best-matching jobs. | `Python` `NLP` `Embeddings` `FastAPI` `Streamlit` |
 | 💬 **[Hybrid RAG Chatbot](https://github.com/Sekharkatakota/Hybrid-RAG-Chatbot)** | Chatbot that uses RAG when documents are uploaded and answers directly with the LLM when they are not. | `LangChain` `LangGraph` `ChromaDB` `Gemini` `FastAPI` `Streamlit` |
 
 ### 🧭 How the Agentic RAG flow works (simplified)
